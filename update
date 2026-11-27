@@ -1,36 +1,36 @@
 {
   "EnableAds": true,
   "EnableTimer": true,
-  "Notes": "Official release Config 1.0.12\n\n🔴France server added ✅ \n🔴United kingdom server added ✅ \n🔴New Airtel kenya Tweaks Added \n\nCredits:DevSupport",
+  "Notes": "Official release Config 1.0.14\n\n🔴New server added ✅ \n🔴New Tweaks Added \n\nCredits:DevSupport",
   "Password": "Techjei1",
   "Servers": [
     {
       "AutoLogin": "True",
       "Flag": "gb",
-      "Name": "United kingdom",
+      "Name": "PreGermany
       "Port1": "443",
       "Port2": "80",
-      "Port3": "2086",
+      "Port3": "80",
       "Protocol": "SSH",
       "SSHPort": "443",
-      "ServerIP": "uk.sshws.net",
+      "ServerIP": "ssh-de-1.vpnv.cc",
       "ServerPass": "123456",
-      "ServerUser": "fastssh.com-dev58",
+      "ServerUser": "freevpn.us-Scetptic",
       "Subname": "",
       "sInfo": "Server by DevSupport"
     },
     {
       "AutoLogin": "True",
       "Flag": "us",
-      "Name": "United States",
+      "Name": "PreUnited States",
       "Port1": "443",
       "Port2": "80",
-      "Port3": "2086",
+      "Port3": "8880",
       "Protocol": "SSH",
       "SSHPort": "443",
-      "ServerIP": "usa1.vpnjz.com",
+      "ServerIP": "cdn.disws.shop",
       "ServerPass": "123456",
-      "ServerUser": "water23-vpnjantit.com",
+      "ServerUser": "grokkko",
       "Subname": "",
       "sInfo": "Server by DevSupport"
     },
@@ -55,7 +55,7 @@
       "Name": "United States",
       "Port1": "443",
       "Port2": "80",
-      "Port3": "8880",
+      "Port3": "80",
       "Protocol": "SSH",
       "SSHPort": "443",
       "ServerIP": "us-3.stunnel.cc",
@@ -89,12 +89,12 @@
       "Json": "",
       "Mode": "SSH",
       "Name": "Flow Unlimited Jamaica",
-      "Payload": "GET wss://[host]/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
+      "Payload": "GET wss://[host]/ HTTP/1.1[crlf]Host: 1.1.1.1[crlf]Upgrade: websocket[crlf][crlf]",
       "ProxyIP": "opm.gov.jm",
       "ProxyPort": "80",
       "SNI": "",
       "SshMode": "HTTP Direct",
-      "SslPort": "443",
+      "SslPort": "",
       "Subname": "HTTP PROXY > PAYLOAD",
       "TunnelType": "2",
       "V2BugHost": "",
@@ -120,7 +120,88 @@
     {
       "DNSHost": "",
       "Flag": "icon",
-      "Json": "{\n  \"log\": { \"loglevel\": \"warning\" },\n  \"inbounds\": [\n    {\n      \"listen\": \"127.0.0.1\",\n      \"port\": 10808,\n      \"protocol\": \"socks\",\n      \"settings\": { \"auth\": \"noauth\", \"udp\": true }\n    }\n  ],\n  \"outbounds\": [\n    {\n      \"address\": \"discoverflow.co\",\n      \"port\": 443,\n      \"streamSettings\": {\n        \"network\": \"ws\",\n        \"security\": \"tls\",\n        \"tlsSettings\": { \"serverName\": \"cdn.disws.shop\" },\n        \"wsSettings\": {\n          \"path\": \"/vless\",\n          \"headers\": { \"Host\": \"cdn.disws.shop\" }\n        }\n      },\n      \"mux\": {\n        \"enabled\": true,\n        \"xudpConcurrency\": 16,\n        \"xudpProxyUDP443\": \"allow\"\n      },\n      \"protocol\": \"vless\",\n      \"settings\": {\n        \"vnext\": [\n          {\n            \"address\": \"cdn.disws.shop\",\n            \"port\": 443,\n            \"users\": [\n              {\n                \"id\": \"d744dacb-720f-49cf-a599-726207b8f3a8\",\n                \"encryption\": \"none\"\n              }\n            ]\n          }\n        ]\n      },\n      \"tag\": \"vless-ws-tls\"\n    }\n  ],\n  \"routing\": {\n    \"rules\": [\n      {\n        \"type\": \"field\",\n        \"network\": \"udp\",\n        \"outboundTag\": \"vless-ws-tls\"\n      }\n    ]\n  }\n}",
+      "Json": "",
+      "Mode": "SSH",
+      "Name": "Digicel limited Jamaica",
+      "Payload": "",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "SNI": "mda.digicelgroup.com/management/identity.do",
+      "SshMode": "HTTP Direct",
+      "SslPort": "443",
+      "Subname": "HTTP PROXY > PAYLOAD",
+      "TunnelType": "2",
+      "V2BugHost": "",
+      "pInfo": "powered by DevSupport "
+    },
+    {
+      "DNSHost": "",
+      "Flag": "icon",
+      "Json": "{
+  "log": {
+    "loglevel": "warning"
+  },
+  "inbounds": [
+    {
+      "listen": "127.0.0.1",
+      "port": 10808,
+      "protocol": "socks",
+      "settings": {
+        "auth": "noauth",
+        "udp": true
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "address": "discoverflow.co",
+      "port": 443,
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "cdn.disws.shop"
+        },
+        "wsSettings": {
+          "path": "/vless",
+          "headers": {
+            "Host": "cdn.disws.shop"
+          }
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "xudpConcurrency": 16,
+        "xudpProxyUDP443": "allow"
+      },
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "cdn.disws.shop",
+            "port": 443,
+            "users": [
+              {
+                "id": "5bacaaa0-0194-4ad9-ba64-3d03f7bc4d1f",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "tag": "vless-ws-tls"
+    }
+  ],
+  "routing": {
+    "rules": [
+      {
+        "type": "field",
+        "network": "udp",
+        "outboundTag": "vless-ws-tls"
+      }
+    ]
+  }
+}",
       "Mode": "SSH",
       "Name": "Flow Unlimited Jamaica VLESS",
       "Payload": "",
@@ -137,20 +218,20 @@
     {
       "DNSHost": "",
       "Flag": "icon",
-      "Json": "{\n  \"log\": { \"loglevel\": \"warning\" },\n  \"inbounds\": [\n    {\n      \"listen\": \"127.0.0.1\",\n      \"port\": 10808,\n      \"protocol\": \"socks\",\n      \"settings\": { \"auth\": \"noauth\", \"udp\": true }\n    }\n  ],\n  \"outbounds\": [\n    {\n      \"tag\": \"ss2022-ws-tls\",\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"discoverflow.co\",\n            \"port\": 443,\n            \"method\": \"2022-blake3-chacha20-poly1305\",\n            \"password\": \"cEukr7o0VrNVo2y1T5ciamMpyw71/7Bapr78AYPS9Zg=\"\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"network\": \"ws\",\n        \"security\": \"tls\",\n        \"tlsSettings\": { \"serverName\": \"cdn.disws.shop\" },\n        \"wsSettings\": {\n          \"path\": \"/ss2022-ws/23\",\n          \"headers\": { \"Host\": \"cdn.disws.shop\" }\n        }\n      },\n      \"mux\": {\n        \"enabled\": true,\n        \"xudpConcurrency\": 16,\n        \"xudpProxyUDP443\": \"allow\"\n      }\n    }\n  ],\n  \"routing\": {\n    \"rules\": [\n      {\n        \"type\": \"field\",\n        \"network\": \"udp\",\n        \"outboundTag\": \"ss2022-ws-tls\"\n      }\n    ]\n  }\n}",
+      "Json": "",
       "Mode": "SSH",
       "Name": "Flow Unlimited Jamaica Shadowsock",
       "Payload": "",
       "ProxyIP": "",
       "ProxyPort": "",
-      "SNI": "",
+      "SNI": "topupflow.com",
       "SshMode": "HTTP Direct",
-      "SslPort": "",
+      "SslPort": "443",
       "Subname": "Xray Shadowsocks",
       "TunnelType": "6",
       "V2BugHost": "",
       "pInfo": "powered by DevSupport"
     }
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.14"
 }
