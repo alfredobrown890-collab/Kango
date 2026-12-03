@@ -1,7 +1,7 @@
 {
   "EnableAds": true,
   "EnableTimer": true,
-  "Notes": "Official release Config 1.0.14\n\n🔴New server added ✅ \n🔴New Tweaks Added \n\nCredits:DevSupport",
+  "Notes": "Official release Config 1.0.15\n\n🔴New server added ✅ \n🔴New Tweaks Added \n\nCredits:DevSupport",
   "Password": "Techjei1",
   "Servers": [
     {
@@ -10,12 +10,12 @@
       "Name": "PreGermany
       "Port1": "443",
       "Port2": "80",
-      "Port3": "80",
+      "Port3": "1194",
       "Protocol": "SSH",
       "SSHPort": "443",
-      "ServerIP": "ssh-de-1.vpnv.cc",
-      "ServerPass": "123456",
-      "ServerUser": "freevpn.us-Scetptic",
+      "ServerIP": "ritronl.tech",
+      "ServerPass": "0000",
+      "ServerUser": "deon",
       "Subname": "",
       "sInfo": "Server by DevSupport"
     },
@@ -25,12 +25,12 @@
       "Name": "PreUnited States",
       "Port1": "443",
       "Port2": "80",
-      "Port3": "8880",
+      "Port3": "1194",
       "Protocol": "SSH",
       "SSHPort": "443",
-      "ServerIP": "cdn.disws.shop",
-      "ServerPass": "123456",
-      "ServerUser": "grokkko",
+      "ServerIP": "tnt.xxxbeeghub.com",
+      "ServerPass": "txtunnel",
+      "ServerUser": "txtunnel",
       "Subname": "",
       "sInfo": "Server by DevSupport"
     },
@@ -40,12 +40,12 @@
       "Name": "Canada",
       "Port1": "443",
       "Port2": "80",
-      "Port3": "80",
+      "Port3": "1194",
       "Protocol": "SSH",
       "SSHPort": "443",
-      "ServerIP": "cas-1.optnl.com",
-      "ServerPass": "123456",
-      "ServerUser": "opentunnel.net-grok8989",
+      "ServerIP": "txtunnel1.arprovpn.win",
+      "ServerPass": "txtunnel",
+      "ServerUser": "txtunnel",
       "Subname": "",
       "sInfo": "powered by DevSupport"
     },
@@ -233,5 +233,5 @@
       "pInfo": "powered by DevSupport"
     }
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }
