@@ -1,7 +1,7 @@
 {
   "EnableAds": true,
   "EnableTimer": true,
-  "Notes": "Official release Config 1.0.15\n\n🔴New server added ✅ \n🔴New Tweaks Added \n\nCredits:DevSupport",
+  "Notes": "Official release Config 1.0.16\n\n🔴New server added ✅ \n🔴New Tweaks Added \n\nCredits:DevSupport",
   "Password": "Techjei1",
   "Servers": [
     {
@@ -135,73 +135,6 @@
       "pInfo": "powered by DevSupport "
     },
     {
-      "DNSHost": "",
-      "Flag": "icon",
-      "Json": "{
-  "log": {
-    "loglevel": "warning"
-  },
-  "inbounds": [
-    {
-      "listen": "127.0.0.1",
-      "port": 10808,
-      "protocol": "socks",
-      "settings": {
-        "auth": "noauth",
-        "udp": true
-      }
-    }
-  ],
-  "outbounds": [
-    {
-      "address": "discoverflow.co",
-      "port": 443,
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn.disws.shop"
-        },
-        "wsSettings": {
-          "path": "/vless",
-          "headers": {
-            "Host": "cdn.disws.shop"
-          }
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "xudpConcurrency": 16,
-        "xudpProxyUDP443": "allow"
-      },
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "cdn.disws.shop",
-            "port": 443,
-            "users": [
-              {
-                "id": "5bacaaa0-0194-4ad9-ba64-3d03f7bc4d1f",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "tag": "vless-ws-tls"
-    }
-  ],
-  "routing": {
-    "rules": [
-      {
-        "type": "field",
-        "network": "udp",
-        "outboundTag": "vless-ws-tls"
-      }
-    ]
-  }
-}",
       "Mode": "SSH",
       "Name": "Flow Unlimited Jamaica VLESS",
       "Payload": "",
@@ -212,7 +145,7 @@
       "SslPort": "",
       "Subname": "Xray JSON (VMess/VLESS/Trojan)",
       "TunnelType": "6",
-      "V2BugHost": "",
+      "V2BugHost": "discoverflow.co",
       "pInfo": "powered by DevSupport"
     },
     {
@@ -233,5 +166,5 @@
       "pInfo": "powered by DevSupport"
     }
   ],
-  "Version": "1.0.15"
+  "Version": "1.0.16"
 }
