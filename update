@@ -5,9 +5,9 @@
   "Password": "Techjei1",
   "Servers": [
     {
-      "AutoLogin": "True",
+      "AutoLogin": "true",
       "Flag": "gb",
-      "Name": "PreGermany
+      "Name": "Germany",
       "Port1": "443",
       "Port2": "80",
       "Port3": "1194",
@@ -20,9 +20,9 @@
       "sInfo": "Server by DevSupport"
     },
     {
-      "AutoLogin": "True",
+      "AutoLogin": "true",
       "Flag": "us",
-      "Name": "PreUnited States",
+      "Name": "United States",
       "Port1": "443",
       "Port2": "80",
       "Port3": "1194",
@@ -35,7 +35,7 @@
       "sInfo": "Server by DevSupport"
     },
     {
-      "AutoLogin": "True",
+      "AutoLogin": "true",
       "Flag": "ca",
       "Name": "Canada",
       "Port1": "443",
@@ -50,7 +50,7 @@
       "sInfo": "powered by DevSupport"
     },
    {
-      "AutoLogin": "True",
+      "AutoLogin": "true",
       "Flag": "us",
       "Name": "United States",
       "Port1": "443",
