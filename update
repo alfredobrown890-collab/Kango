@@ -1,7 +1,7 @@
 {
   "EnableAds": true,
   "EnableTimer": true,
-  "Notes": "Official release Config 1.0.16\n\n🔴New server added ✅ \n🔴New Tweaks Added \n\nCredits:DevSupport",
+  "Notes": "Official release Config 1.0.17\n\n🔴New server added ✅ \n🔴New Tweaks Added \n\nCredits:DevSupport",
   "Password": "Techjei1",
   "Servers": [
     {
@@ -89,8 +89,8 @@
       "Json": "",
       "Mode": "SSH",
       "Name": "Flow Unlimited Jamaica",
-      "Payload": "GET wss://[host]/ HTTP/1.1[crlf]Host: 1.1.1.1[crlf]Upgrade: websocket[crlf][crlf]",
-      "ProxyIP": "opm.gov.jm",
+      "Payload": "GET wss://[host]/ HTTP/1.1[crlf]Host: facebook.com.com[crlf]Upgrade: websocket[crlf][crlf]",
+      "ProxyIP": "sflcn.com",
       "ProxyPort": "80",
       "SNI": "",
       "SshMode": "HTTP Direct",
@@ -137,15 +137,15 @@
     {
       "Mode": "SSH",
       "Name": "Flow Unlimited Jamaica VLESS",
-      "Payload": "",
-      "ProxyIP": "",
-      "ProxyPort": "",
+      "Payload": "GET wss://[host]/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
+      "ProxyIP": "104.16.9.27",
+      "ProxyPort": "80",
       "SNI": "",
       "SshMode": "HTTP Direct",
       "SslPort": "",
       "Subname": "Xray JSON (VMess/VLESS/Trojan)",
       "TunnelType": "6",
-      "V2BugHost": "discoverflow.co",
+      "V2BugHost": "",
       "pInfo": "powered by DevSupport"
     },
     {
@@ -154,10 +154,10 @@
       "Json": "",
       "Mode": "SSH",
       "Name": "Flow Unlimited Jamaica Shadowsock",
-      "Payload": "",
-      "ProxyIP": "",
-      "ProxyPort": "",
-      "SNI": "topupflow.com",
+      "Payload": "GET wss://[host]/ HTTP/1.1[crlf]Host: facebook.com.com[crlf]Upgrade: websocket[crlf][crlf]",
+      "ProxyIP": "topupflow.com",
+      "ProxyPort": "80",
+      "SNI": "discoverflow.co",
       "SshMode": "HTTP Direct",
       "SslPort": "443",
       "Subname": "Xray Shadowsocks",
@@ -166,5 +166,5 @@
       "pInfo": "powered by DevSupport"
     }
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }
