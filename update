@@ -151,6 +151,23 @@
       "V2BugHost": "",
       "pInfo": "powered by DevSupport "
     },
+ {
+      "DNSHost": "",
+      "Flag": "icon",
+      "Json": "",
+      "Mode": "SSH",
+      "Name": "WorldWide Pass",
+      "Payload": "",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "SNI": "0.facebook.net",
+      "SshMode": "HTTP Direct",
+      "SslPort": "443",
+      "Subname": "HTTP PROXY > PAYLOAD",
+      "TunnelType": "2",
+      "V2BugHost": "",
+      "pInfo": "powered by DevSupport "
+    },
     {
       "DNSHost": "",
       "Flag": "icon",
