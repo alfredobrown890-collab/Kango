@@ -1,5 +1,5 @@
 {
-  "Version": "1.0.20",
+  "Version": "1.0.21",
   "Servers": [
     {
       "Name": "Germany",
@@ -60,6 +60,22 @@
       "ServerPass": "123456",
       "AutoLogin": "true",
       "sInfo": "powered by DevSupport"
+    },
+    {
+      "Name": "(OVPN)Serverless",
+      "ServerIP": "cdn.disws.shop",
+      "Protocol": "OVPN",
+      "AutoLogin": "False",
+      "Subname": "jm",
+      "Flag": "jm",
+      "ServerPort": "443",
+      "Port1": "443",
+      "Port2": "80",
+      "Port3": "443",
+      "ServerUser": "retro",
+      "ServerPass": "6790",
+      "sInfo": "Server Oveload",
+      "UseCustomCert": "false"
     }
   ],
   "Tweaks": [
@@ -392,7 +408,7 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 1.0.20🔴New server added ✅ 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 1.0.21🔴New server added ✅ 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true
 }
